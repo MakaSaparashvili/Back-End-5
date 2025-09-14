@@ -1,3 +1,5 @@
+import math
+
 class Shape:
     def __init__(self, name):
         self.name = name
@@ -13,8 +15,6 @@ class Rectangle(Shape):
 
     def area(self):
         return self.width * self.height
-
-import math
 
 class Circle(Shape):
     def __init__(self, radius):
